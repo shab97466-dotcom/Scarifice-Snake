@@ -1,0 +1,42 @@
+🐍 Snake Sacrifice
+
+Snake Sacrifice is not just a game—it’s a test of patience, reflexes, and willpower. Inspired by the timeless Snake classic, this version adds a colorful theme and a brutal twist:
+
+Every apple you eat is a sacrifice.
+Your snake grows longer, your path grows tighter, and survival becomes harder.
+
+🎮 Gameplay
+
+Guide the snake across the arena.
+
+Devour apples to gain score.
+
+With every apple eaten, your snake grows—and so does the difficulty.
+
+Apples don’t make life easier; they spawn at tricky, awkward spots, forcing you to risk it all.
+
+⚡ Why It’s Harder
+
+Turning becomes tighter as the snake grows longer.
+
+Apples are placed in tough blocks, demanding precision and timing.
+
+What feels like victory at first quickly turns into a struggle for survival.
+
+✨ Features
+
+A colorful, vibrant theme that makes the experience lively.
+
+Fast-paced and unforgiving gameplay.
+
+Perfect for youth and teens who crave challenge. (Older players can try too—but beware, this game doesn’t forgive easily!)
+
+🕹️ How to Play
+
+Run the game file.
+
+Use Arrow Keys / WASD to control the snake.
+
+Eat apples, increase your score.
+
+Survive as long as you can—the sacrifice grows with you.
